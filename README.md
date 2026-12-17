@@ -2,7 +2,7 @@
 
 Je travaille dans les réseaux de fibre optique et je suis titulaire d'un master en Data Science. Je m'intéresse à ce que l'IA peut apporter à l'exploitation des réseaux.
 
-**En ce moment** : réseaux (programme CCNA), automatisation et machine learning.
+**En ce moment** : réseaux, automatisation et machine learning.
 
 ## Projets
 
