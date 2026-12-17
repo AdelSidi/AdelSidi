@@ -1,11 +1,14 @@
-- 👋 Hi, I’m @AdelSidi
-- 👀 I’m interested in Machine learning  and Deep learning
-- 🌱 I’m currently learning  Data Science
-- 💞️ I’m looking to collaborate on projet 
- 📫 How to reach me on facebook
- Adel Eljeily
+# Bonjour, je suis Adel 👋
 
-<!---
-AdelSidi/AdelSidi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Je travaille dans les réseaux de fibre optique et je suis titulaire d'un master en Data Science. Je m'intéresse à ce que l'IA peut apporter à l'exploitation des réseaux.
+
+**En ce moment** : réseaux (programme CCNA), automatisation et machine learning.
+
+## Projets
+
+| Projet | Sujet | Outils |
+|---|---|---|
+| [logo-detection-yolov5](https://github.com/AdelSidi/logo-detection-yolov5) | Détection de logos sur mobile | YOLOv5, TensorFlow Lite |
+| [fake-news-detection-nlp](https://github.com/AdelSidi/fake-news-detection-nlp) | Détection de fausses nouvelles | scikit-learn, NLTK, Flask |
+| [image-text-extraction-ocr](https://github.com/AdelSidi/image-text-extraction-ocr) | Extraction de texte depuis une image | OpenCV, Tesseract, Flask |
+| [ml-classification-regression](https://github.com/AdelSidi/ml-classification-regression) | Clustering, classification et régression | scikit-learn, Weka |
