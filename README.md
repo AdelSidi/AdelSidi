@@ -10,10 +10,10 @@ Web tools I built for the Fiber Optics Department of RIMATEL. The code is not pu
 
 | Application | Topic | Tools |
 |---|---|---|
-| [suivi-derangements-backbone](https://github.com/AdelSidi/suivi-derangements-backbone) | Backbone and FTTH fault tracking | Flask, SQLite, JavaScript |
-| [ports-splitters-ftth](https://github.com/AdelSidi/ports-splitters-ftth) | FTTH splitter port occupancy | Flask, SQLite, JavaScript |
-| [clients-ftth-cabinets](https://github.com/AdelSidi/clients-ftth-cabinets) | FTTH customers by cabinet and splitter | Flask, SQLite, Leaflet |
-| [depenses-fibre](https://github.com/AdelSidi/depenses-fibre) | Daily expense reports | JavaScript, Flask, SheetJS, jsPDF |
+| [backbone-fault-tracking](https://github.com/AdelSidi/backbone-fault-tracking) | Backbone and FTTH fault tracking | Flask, SQLite, JavaScript |
+| [ftth-splitter-ports](https://github.com/AdelSidi/ftth-splitter-ports) | FTTH splitter port occupancy | Flask, SQLite, JavaScript |
+| [ftth-customers-by-cabinet](https://github.com/AdelSidi/ftth-customers-by-cabinet) | FTTH customers by cabinet and splitter | Flask, SQLite, Leaflet |
+| [fiber-expenses](https://github.com/AdelSidi/fiber-expenses) | Daily expense reports | JavaScript, Flask, SheetJS, jsPDF |
 
 ## Data science projects
 
